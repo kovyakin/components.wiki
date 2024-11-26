@@ -30,12 +30,7 @@ and is added to work with Laravel.
 
   ## Usage
 - php artisan vendor:publish --tag=components or php artisan components:initialize
-- Add to the end of the file :
-```php
-    <script src="{{asset('/vendor/components/table/table.js')}}" type="module"></script>
-    <link href="{{asset('/vendor/components/table/table.css')}}" rel="stylesheet" />
-    <link href="{{asset('/vendor/components/table/table_style.css')}}" rel="stylesheet" />
-```
+
 - The next step is to create a table class,example
 ```php
  php artisan components:table UserTable
@@ -64,13 +59,7 @@ Where
 - 'width' - column width;
   'fixed' - to fix the column or not.
 
-### Set Items:
-```php
-     protected static function dataTable(): Collection| null
-     {
-         return self::$items =  User::all();
-     }
-```
+
 ### Set in "app/Components/Table/UserTable.php"
 ```php
      private static bool $useApi = false;
