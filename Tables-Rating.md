@@ -21,8 +21,7 @@
 
 ## Main
 
-This package is developed on Vue3 (https://github.com/HC200ok/vue3-easy-data-table/)
-and is added to work with Laravel.
+This package is developed on Vue3 and is added to work with Laravel.
 
 # Rating
 
@@ -33,7 +32,7 @@ use useRating customizable component for star ratings.
 
 ```
 
- <img src="https://github.com/kovyakin/components/blob/master/docs/images/6.png" alt="image">
+ <img src="https://github.com/kovyakin/components/blob/master/src/docs/images_table/6.png" alt="image">
 you can change the styles of stars etc.
 
 ```php
