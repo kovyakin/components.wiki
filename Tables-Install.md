@@ -74,3 +74,9 @@ where table="UserTable" - table class name, case insensitive.
 
   <img width='600' src="https://github.com/kovyakin/components/blob/master/src/docs/images_table/2.png" alt="image">
 
+Place on the main page 
+
+```php
+@stack('table')
+```
+
