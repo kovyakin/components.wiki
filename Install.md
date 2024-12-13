@@ -19,8 +19,7 @@
 - PHP 8.2 +.
 
 ## Main
-This package is developed on Vue3 (https://github.com/HC200ok/vue3-easy-data-table/)
-and is added to work with Laravel.
+This package is developed on Vue3 and is added to work with Laravel.
 
 ### Installation
 
@@ -73,5 +72,5 @@ where table="UserTable" - table class name, case insensitive.
 
 ## Important! In one blade you can use only one component with a certain name, and many components with different names
 
-  <img width='600' src="https://github.com/kovyakin/components/blob/master/docs/images/2.png" alt="image">
+  <img width='600' src="https://github.com/kovyakin/components/blob/master/src/docs/images_table/2.png" alt="image">
 
