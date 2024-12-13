@@ -47,7 +47,7 @@ or in any other way.
 view('components::expanded') - your viev.
 
 
-<img src="https://github.com/kovyakin/components/blob/master/docs/images/7.png" alt="image">
+<img src="https://github.com/kovyakin/components/blob/master/src/docs/images_table/7.png" alt="image">
 
 in the example
 ```php
