@@ -12,7 +12,7 @@
 
 </div>
 
-# Component Table for Laravel
+# Component Charts for Laravel
 
 ## Requirements
 
