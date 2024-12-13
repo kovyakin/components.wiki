@@ -21,8 +21,7 @@
 
 ## Main
 
-This package is developed on Vue3 (https://github.com/HC200ok/vue3-easy-data-table/)
-and is added to work with Laravel.
+This package is developed on Vue and is added to work with Laravel.
 
 # Alternating
 
