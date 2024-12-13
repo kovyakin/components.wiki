@@ -9,4 +9,4 @@ Welcome to the Charts Components documentation
 
 [Charts](https://github.com/kovyakin/components/wiki/Charts)
 
-<img src="https://github.com/kovyakin/components/blob/master/src/docs/images_charts/9.png" alt="image">
+<img src="https://github.com/kovyakin/components/blob/master/src/docs/images_charts/1.png" alt="image">
