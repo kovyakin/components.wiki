@@ -21,8 +21,7 @@
 
 ## Main
 
-This package is developed on Vue3 (https://github.com/HC200ok/vue3-easy-data-table/)
-and is added to work with Laravel.
+This package is developed on Vue3 and is added to work with Laravel.
 
 # Show Index
 
@@ -32,4 +31,4 @@ Set if you need to get an index of records, example
      protected static bool $show_index = true;
 ```
 
- <img src="https://github.com/kovyakin/components/blob/master/docs/images/3.png" alt="image">
+ <img src="https://github.com/kovyakin/components/blob/master/src/docs/images_table/3.png" alt="image">
