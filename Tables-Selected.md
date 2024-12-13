@@ -21,8 +21,7 @@
 
 ## Main
 
-This package is developed on Vue3 (https://github.com/HC200ok/vue3-easy-data-table/)
-and is added to work with Laravel.
+This package is developed on Vue3 and is added to work with Laravel.
 
 # Selected
 
@@ -33,7 +32,7 @@ Use to selected items, example
      }
 ```
 
-<img src="https://github.com/kovyakin/components/blob/master/docs/images/5.png" alt="image">
+<img src="https://github.com/kovyakin/components/blob/master/src/docs/images_table/5.png" alt="image">
 
 if $allowGroupDelete = true then you can delete multiple selected records
 
