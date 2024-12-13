@@ -1,1 +1,0 @@
-New sidebarhttps://github.com/kovyakin/components/wiki/_new
